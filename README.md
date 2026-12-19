@@ -7,6 +7,6 @@ A machine learning project that predicts used car selling prices using Python ,p
 -Split the data into training and test sets
 -Trained a Linear Regression baseline,R2 score about 0.40
 -Trained a Random Forest model,R2 score about 0.50
-
+-Trained a Random Forest on log-transformed prices,R2 score about 0.51
 ##Tools
 python, pandas, scikit-learn, Google colab
